@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NewsToons turns big news into bright, easy-to-understand stories for curious kids.">
+  <title>NewsToons | Big news, small words, big fun!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="NewsToons home">
+        <span class="brand-mark" aria-hidden="true">📰</span>
+        <span>News<span class="brand-accent">Toons</span></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#today">Today's news</a>
+        <a href="#quiz-zone">Quiz zone</a>
+        <a href="#about">About</a>
+      </nav>
+      <button class="icon-button" id="theme-button" type="button" aria-label="Switch color mood" title="Switch color mood">☀️</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> The daily doodle desk</p>
+        <h1 id="hero-title">Big news.<br><span>Small words.</span><br>Big fun!</h1>
+        <p class="hero-text">A bright little news break for curious minds. Discover what is happening around the world, explained simply and positively.</p>
+        <a class="button button-coral" href="#today">Explore today's stories <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-label="A cartoon newspaper mascot waving hello" role="img">
+        <div class="sun-ray ray-one"></div><div class="sun-ray ray-two"></div><div class="sun-ray ray-three"></div>
+        <div class="speech-bubble">Hi, news explorer!</div>
+        <div class="mascot">
+          <div class="mascot-page"><span class="page-line"></span><span class="page-line short"></span><span class="page-line"></span><span class="page-line tiny"></span></div>
+          <span class="mascot-eye eye-left"></span><span class="mascot-eye eye-right"></span><span class="mascot-smile">⌣</span>
+          <div class="mascot-hand">✋</div>
+        </div>
+        <span class="spark spark-one">✦</span><span class="spark spark-two">✧</span>
+      </div>
+    </section>
+
+    <section class="today-section" id="today" aria-labelledby="today-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">Fresh from the fun desk</p><h2 id="today-title">Today's top toons</h2></div>
+          <p class="date-stamp">FRIDAY <strong>21</strong> AUG 2026</p>
+        </div>
+        <div class="story-grid">
+          <article class="story-card card-blue">
+            <div class="story-top"><span class="topic-tag">SCIENCE</span><span class="story-icon" aria-hidden="true">🧪</span></div>
+            <h3>Super soil could help gardens grow</h3>
+            <p>Scientists are testing special soil helpers made from tiny living organisms. These helpers can give plants a boost while using less water.</p>
+            <button class="fact-button" type="button" aria-expanded="false"><span>Did you know?</span> <span class="plus">+</span></button>
+            <div class="fact-content" hidden>Healthy soil is home to billions of tiny creatures. Many of them help plants find nutrients.</div>
+            <button class="read-more" type="button" aria-expanded="false">Read the full story <span>+</span></button>
+            <div class="more-content" hidden>Researchers are checking how these natural helpers work in different places. Their goal is to help farmers grow food in a planet-friendly way.</div>
+          </article>
+
+          <article class="story-card card-coral">
+            <div class="story-top"><span class="topic-tag">ANIMALS</span><span class="story-icon" aria-hidden="true">🐾</span></div>
+            <h3>Wildlife bridges give animals a safe crossing</h3>
+            <p>In some places, green bridges stretch over busy roads. They help animals travel between their forest homes without crossing traffic.</p>
+            <button class="fact-button" type="button" aria-expanded="false"><span>Did you know?</span> <span class="plus">+</span></button>
+            <div class="fact-content" hidden>Wildlife bridges can be covered with trees, grass, and even little logs to feel like a real forest path.</div>
+            <button class="read-more" type="button" aria-expanded="false">Read the full story <span>+</span></button>
+            <div class="more-content" hidden>Camera traps let scientists see which animals use the bridges. Small animals and big animals can both become bridge travelers.</div>
+          </article>
+
+          <article class="story-card card-yellow">
+            <div class="story-top"><span class="topic-tag">SPACE</span><span class="story-icon" aria-hidden="true">🚀</span></div>
+            <h3>A new telescope takes a giant sky peek</h3>
+            <p>A powerful telescope is sending back pictures of faraway stars and galaxies. Each picture gives space scientists a new puzzle to solve.</p>
+            <button class="fact-button" type="button" aria-expanded="false"><span>Did you know?</span> <span class="plus">+</span></button>
+            <div class="fact-content" hidden>Looking into space is also looking into the past because light takes time to travel.</div>
+            <button class="read-more" type="button" aria-expanded="false">Read the full story <span>+</span></button>
+            <div class="more-content" hidden>Telescopes collect light that our eyes cannot see. That helps reveal stars being born and clouds of colorful space dust.</div>
+          </article>
+
+          <article class="story-card card-green">
+            <div class="story-top"><span class="topic-tag">PLANET</span><span class="story-icon" aria-hidden="true">🌱</span></div>
+            <h3>City rooftops are becoming tiny forests</h3>
+            <p>People in cities are planting gardens on rooftops. These green spaces can give bees a snack and make hot buildings feel cooler.</p>
+            <button class="fact-button" type="button" aria-expanded="false"><span>Did you know?</span> <span class="plus">+</span></button>
+            <div class="fact-content" hidden>Some rooftop gardens collect rainwater, so less water runs away down the drain.</div>
+            <button class="read-more" type="button" aria-expanded="false">Read the full story <span>+</span></button>
+            <div class="more-content" hidden>Gardeners choose plants that can handle sunshine and wind. Even a few pots on a balcony can make a difference.</div>
+          </article>
+
+          <article class="story-card card-purple">
+            <div class="story-top"><span class="topic-tag">SPORTS</span><span class="story-icon" aria-hidden="true">⚽</span></div>
+            <h3>Community games bring everyone to the field</h3>
+            <p>Neighborhoods are organizing friendly sports days where people of all ages can play. The goal is teamwork, movement, and lots of smiles.</p>
+            <button class="fact-button" type="button" aria-expanded="false"><span>Did you know?</span> <span class="plus">+</span></button>
+            <div class="fact-content" hidden>Playing together can help people make friends and practice listening, sharing, and cheering.</div>
+            <button class="read-more" type="button" aria-expanded="false">Read the full story <span>+</span></button>
+            <div class="more-content" hidden>There are games for every kind of player, including walking races, relay games, and skill challenges. Everyone gets to be part of the team.</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quiz-section" id="quiz-zone" aria-labelledby="quiz-title">
+      <div class="container quiz-layout">
+        <div class="quiz-intro"><p class="eyebrow">Think it through</p><h2 id="quiz-title">The big brain<br><span>pop quiz!</span></h2><p>Three quick questions. Earn a star for every bright answer.</p><div class="star-score" aria-live="polite"><span id="score-stars">☆☆☆</span> <small id="score-label">0 / 3 stars</small></div></div>
+        <div class="quiz-card">
+          <div class="quiz-progress"><span id="progress-bar"></span></div>
+          <p class="question-number" id="question-number">QUESTION 1 OF 3</p>
+          <h3 id="question-text">What can a wildlife bridge help animals do?</h3>
+          <div class="answers" id="answers">
+            <button class="answer" type="button" data-correct="true">Cross a busy road safely</button>
+            <button class="answer" type="button">Fly to the moon</button>
+            <button class="answer" type="button">Build a spaceship</button>
+          </div>
+          <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+          <button class="button button-dark next-button" id="next-button" type="button" disabled>Next question <span>→</span></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="about"><div class="container footer-wrap"><div class="brand"><span class="brand-mark">📰</span><span>News<span class="brand-accent">Toons</span></span></div><p>Keep asking great questions. See you tomorrow!</p><small>Stories are simplified for young readers and are made for learning together.</small></div></footer>
+</body>
+</html>
